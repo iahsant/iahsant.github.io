@@ -67,6 +67,11 @@ ninja.data = [{
           description: "",
           section: "Talks",handler: () => {
               window.location.href = "/talks/2026-11-20-university-day/";
+            },},{id: "talks-scyphy-seminar",
+          title: 'Scyphy Seminar',
+          description: "",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2026-12-09-scyphy-seminar/";
             },},{
       id: 'light-theme',
       title: 'Change theme to light',
